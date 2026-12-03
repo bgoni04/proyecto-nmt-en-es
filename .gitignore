@@ -1,0 +1,17 @@
+# Datos (se descargan con el bloque de la Sección 3)
+data/
+spa.txt
+spa-eng.zip
+_about.txt
+
+# Checkpoints y resultados locales (en Colab viven en Google Drive)
+checkpoints/
+*.pt
+*.pt.tmp
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
